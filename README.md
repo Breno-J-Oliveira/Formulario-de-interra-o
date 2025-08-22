@@ -69,5 +69,7 @@ Ele serve para **treinar a estruturação de formulários**, organização visua
 
 ---
 
-## 📂 Estrutura do Projeto
+## ✅ Conclusão
 
+Este mini-projeto demonstra como criar um **formulário HTML funcional** e organizado, permitindo que usuários insiram dados variados.  
+Pode ser usado como base para **portfólios, trabalhos escolares ou sistemas de cadastro simples**.
